@@ -91,7 +91,7 @@
     "UI_PZ_Pulse_QL_None": "Ei pikapalkin paikkoja",
     "UI_PZ_Pulse_QL_Hotkey": "Pikanäppäin {1}",
     "UI_PZ_Pulse_QL_InHand": "Juuri nyt kädessä",
-    "UI_PZ_Pulse_QL_Equipped": "varustettu",
+    "UI_PZ_Pulse_QL_Equipped": "Käytössä",
     "UI_PZ_Pulse_QL_Empty": "tyhjä",
     "UI_PZ_Pulse_Health_OverallStatus": "Koko kehon tila",
     "UI_PZ_Pulse_Wound_Bitten": "Purema",

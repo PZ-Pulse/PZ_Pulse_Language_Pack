@@ -91,7 +91,7 @@
     "UI_PZ_Pulse_QL_None": "Немає слотів швидкого доступу",
     "UI_PZ_Pulse_QL_Hotkey": "Клавіша {1}",
     "UI_PZ_Pulse_QL_InHand": "Зараз у руках",
-    "UI_PZ_Pulse_QL_Equipped": "Оснащений",
+    "UI_PZ_Pulse_QL_Equipped": "оснащений",
     "UI_PZ_Pulse_QL_Empty": "порожньо",
     "UI_PZ_Pulse_Health_OverallStatus": "Загальний стан",
     "UI_PZ_Pulse_Wound_Bitten": "Укус",
